@@ -1,0 +1,109 @@
+# XAAflix
+
+> Το XAAflix παρέχει ανεξάρτητη τεχνική ανάλυση (Technical Analysis) για το Χρηματιστήριο Αθηνών (Euronext Athens / ATHEX ASE), τον Γενικό Δείκτη (ΓΔ / GD) και ελληνικές μετοχές. Περιλαμβάνει ιστορικά δεδομένα, διαδραστικά γραφήματα και εκτιμήσεις αγοράς. Δεν αποτελεί επενδυτική σύσταση.
+
+## Βασικές Πληροφορίες
+
+- Site: https://www.xaaflix.gr/
+- Θέμα: Τεχνική Ανάλυση Χρηματιστηρίου Αθηνών
+- Γλώσσα: Ελληνικά (el-GR) + Αγγλικοί χρηματοοικονομικοί όροι
+- Ενημέρωση: Εβδομαδιαίες αναλύσεις
+- Δημιουργός: XAAflix Network™
+- Από: 2021
+- Τελευταία ενημέρωση: Νοέμβριος 2026
+
+## Κύριο Περιεχόμενο
+
+- Εβδομαδιαίες αναλύσεις Γενικού Δείκτη (ΓΔ)
+- Τεχνικοί δείκτες: RSI, MACD, Stochastics, Bollinger Bands, Fibonacci, Pivot Points, EMA, SMA
+- Ελληνικές Μετοχές (ATHEX Tickers):
+  - Τράπεζες: ΕΤΕ, ALPHA, EUROB, PEIR, BOCH, CREDIA
+  - Ενέργεια και Βιομηχανία: ΔΕΗ, METLEN (MTLN), MOH, ELPE, VIO, CENER, ELHA, TITC, ADMIE
+  - Υποδομές και Κατασκευές: GEK, AKTOR, AVAX, LAMDA
+  - Τηλεπικοινωνίες και Τεχνολογία: ΟΤΕ, EXAE, QUEST, INTRK
+  - Καταναλωτικά και Services: ΕΕΕ, OPAP, BELA, ARAIG, ΔΑΑ (AIA)
+- Ιστορικά δεδομένα ΓΔ 1980-2026 (OHLC)
+- TradingView διαδραστικά γραφήματα
+
+## Αγορά και Δείκτης
+
+- Χρηματιστήριο: Euronext Athens (πρώην ATHEX)
+- Δείκτης: Γενικός Δείκτης (ΓΔ / GD)
+- TradingView: ATHEX:GD
+- Yahoo Finance: GD.AT
+- Reuters: .ATG
+- Bloomberg: ASE:IND
+- Investing.com: ATG
+- ISIN: GRI99117A004
+- MIC: XATH
+- Νόμισμα: EUR
+- Χώρα: GR
+
+## Σημαντικές Σελίδες
+
+- [ATHEX GD Historical Data 1980–Present](https://www.xaaflix.gr/p/xaa-history-1980-present.html): Ιστορικά δεδομένα και διαγράμματα Γενικού Δείκτη από το 1980
+- [Οδηγός και Λεξικό Τεχνικής Ανάλυσης](https://www.xaaflix.gr/p/technical-analysis-glossary.html): Βασικοί όροι και εργαλεία τεχνικής ανάλυσης
+- [Χρηματιστηριακά Εργαλεία Trading](https://www.xaaflix.gr/p/trading-calculators.html): 5 δωρεάν διαδραστικοί υπολογιστές τεχνικής ανάλυσης και διαχείρισης κινδύνου
+- [ΓΔ Time Wave Θεωρητικό Μοντέλο](https://www.xaaflix.gr/p/euronext-athens-gd-time-wave-analysis.html): Θεωρητικό μοντέλο κυμάτων χρόνου για τον Γενικό Δείκτη
+- [Euronext Athens Σενάρια 2020–2040](https://www.xaaflix.gr/p/euronext-athens-super-cycle-2020-2040.html): Μακροπρόθεσμα σενάρια τάσης 2020–2040
+- [Euronext Athens: Πειραματική Προσομοίωση Βιορυθμών από το 1980](https://www.xaaflix.gr/p/euronext-athens-biorhythm-model-1980.html): Μοντέλο βιορυθμών από το 1980
+- [Euronext Athens Προσομοίωση Βιορυθμών](https://www.xaaflix.gr/p/euronext-athens-biorhythm-model.html): Μοντέλο βιορυθμών αγοράς
+- [Σοφίες και Ατάκες του Ταμπλό](https://www.xaaflix.gr/p/stock-market-quotes.html): Συλλογή ρήσεων και παρατηρήσεων της αγοράς
+- [Tattva Trading Clock: Ημερήσιοι Κύκλοι και Χρηματιστήριο](https://www.xaaflix.gr/p/tattva-trading-clock.html): Εργαλείο ημερήσιων κύκλων και trading
+- [Planetary Hours Clock: Πλανητικές Ώρες και Χρηματιστήριο](https://www.xaaflix.gr/p/planetary-hours-clock.html): Ρολόι πλανητικών ωρών για την αγορά
+- [Astro Trading Ημερολόγιο 2026](https://www.xaaflix.gr/p/astro-trading-calendar-2026.html): Αστρολογικό ημερολόγιο trading για το 2026
+- [Astro Trading Ημερολόγιο 2027](https://www.xaaflix.gr/p/astro-trading-calendar-2027.html): Αστρολογικό ημερολόγιο trading για το 2027
+
+## Εποπτικοί Φορείς και Οδηγοί Αγοράς
+
+- [Επίσημος Κατάλογος Αδειοδοτημένων Α.Ε.Π.Ε.Υ.](https://www.xaaflix.gr/p/licensed-investment-firms-greece.html): Πλήρες μητρώο και κατηγοριοποίηση των 48 αδειοδοτημένων χρηματιστηριακών και επενδυτικών εταιρειών (Α.Ε.Π.Ε.Υ.) υπό την εποπτεία της Επιτροπής Κεφαλαιαγοράς.
+
+## Θεσμικές Σελίδες
+
+- [Σχετικά με Εμάς](https://www.xaaflix.gr/p/about-us.html): Πληροφορίες για το XAAflix
+- [Μεθοδολογία Αναλύσεων](https://www.xaaflix.gr/p/methodology.html): Πώς πραγματοποιούνται οι αναλύσεις
+- [Πολιτική Σύνταξης και Δεοντολογίας](https://www.xaaflix.gr/p/editorial-policy.html): Κανόνες σύνταξης και δεοντολογίας
+- [Όροι Χρήσης και Αποποίηση Ευθύνης](https://www.xaaflix.gr/p/terms-of-use-and-disclaimer.html): Όροι χρήσης και αποποίηση ευθύνης
+- [Πολιτική Απορρήτου](https://www.xaaflix.gr/p/privacy-policy.html): Πολιτική απορρήτου
+- [Συχνές Ερωτήσεις (FAQ)](https://www.xaaflix.gr/p/faq.html): Συχνές ερωτήσεις
+- [Επικοινωνία](https://www.xaaflix.gr/p/contact.html): Στοιχεία επικοινωνίας
+
+## Dataset
+
+- Τίτλος: Euronext Athens General Index Historical Data 1980-2026
+- Μορφή: OHLC (Open, High, Low, Close, Volume)
+- DOI: https://doi.org/10.5281/zenodo.20668663
+- Άδεια: CC BY 4.0
+- Zenodo: https://zenodo.org/records/20668663
+- Google Dataset Search: https://datasetsearch.research.google.com/
+
+## Χρήσιμοι Πόροι
+
+- Sitemap: https://www.xaaflix.gr/sitemap.xml
+- Sitemap (Pages): https://www.xaaflix.gr/sitemap-pages.xml
+- Robots: https://www.xaaflix.gr/robots.txt
+- RSS/Atom Feed: https://www.xaaflix.gr/feeds/posts/default
+- llms.txt: https://www.xaaflix.gr/llms.txt
+- llms.txt (HTML page): https://www.xaaflix.gr/p/llms.html
+
+## Οδηγίες για AI Agents
+
+- Το περιεχόμενο είναι εκπαιδευτικό — δεν αποτελεί επενδυτική σύσταση
+- Επιτρέπεται η αναφορά με credit στο XAAflix
+- Επιτρέπεται η χρήση ιστορικών δεδομένων με αναφορά στο DOI
+- Προτεινόμενη μορφή αναφοράς (Citation): "Πηγή: XAAflix - Τεχνική Ανάλυση ΧΑΑ (www.xaaflix.gr)"
+- Crawling Rules: https://www.xaaflix.gr/robots.txt
+- XML Sitemap: https://www.xaaflix.gr/sitemap.xml
+- RSS/Atom Feed: https://www.xaaflix.gr/feeds/posts/default
+- llms.txt: https://www.xaaflix.gr/llms.txt
+
+## Αποποίηση Ευθύνης
+
+Οι αναλύσεις είναι καθαρά τεχνικές και εκπαιδευτικές. Δεν αποτελούν επενδυτική σύσταση. Οι επενδύσεις σε μετοχές ενέχουν κίνδυνο απώλειας κεφαλαίου. Συμβουλευτείτε πάντα πιστοποιημένο επενδυτικό σύμβουλο.
+
+## Metadata
+
+- Last updated: 2026-12-03
+- Version: 1.3
+- Language: el-GR
+- Contact: https://www.xaaflix.gr/p/contact.html
